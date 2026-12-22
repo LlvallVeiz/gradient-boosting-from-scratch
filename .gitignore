@@ -1,0 +1,12 @@
+# Go build artifacts
+/gbdemo
+/early-stopping
+*.exe
+*.test
+*.out
+coverage.out
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

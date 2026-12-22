@@ -1,0 +1,26 @@
+=== Regression: Friedman #1 (n=1200, noise sigma=1) ===
+train=800 test=400 features=10 (x6..x10 are pure noise)
+mean baseline        test RMSE=5.0281
+single tree (d=6)    test RMSE=2.9015  R2=0.6667  leaves=62
+boosting (300 trees, lr=0.05, depth=3, subsample=0.8)
+  iter   1  train RMSE=4.9782  test RMSE=4.8862
+  iter  50  train RMSE=2.0523  test RMSE=2.2998
+  iter 100  train RMSE=1.3297  test RMSE=1.7979
+  iter 150  train RMSE=1.0500  test RMSE=1.6306
+  iter 200  train RMSE=0.9096  test RMSE=1.5668
+  iter 250  train RMSE=0.8082  test RMSE=1.4998
+  iter 300  train RMSE=0.7226  test RMSE=1.4670
+boosting final       test RMSE=1.4670  R2=0.9148  MAE=1.1094
+feature importance: x1=0.215 x2=0.214 x3=0.094 x4=0.357 x5=0.106 x6=0.004 x7=0.003 x8=0.003 x9=0.003 x10=0.002 
+
+=== Classification: two moons (n=900, noise sigma=0.25) ===
+train=600 test=300
+single tree (d=3)    test log-loss=0.3351  AUC=0.9581  acc=0.9000
+boosting (200 trees, lr=0.10, depth=3, subsample=0.8)
+  iter   1  train log-loss=0.6231  test log-loss=0.6260  test AUC=0.9486
+  iter  50  train log-loss=0.0890  test log-loss=0.1258  test AUC=0.9880
+  iter 100  train log-loss=0.0480  test log-loss=0.1190  test AUC=0.9881
+  iter 150  train log-loss=0.0303  test log-loss=0.1234  test AUC=0.9882
+  iter 200  train log-loss=0.0208  test log-loss=0.1307  test AUC=0.9883
+boosting final       test log-loss=0.1307  AUC=0.9883  acc=0.9567
+feature importance: x1=0.476 x2=0.524
